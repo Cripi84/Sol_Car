@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "360140944876",
+    "project_id": "sol-car",
+    "storage_bucket": "sol-car.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360140944876:android:3ff9da4a7837c0dc197cc9",
+        "android_client_info": {
+          "package_name": "com.example.sol_car"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_JkeZeYWnIwGjyA5eb6xOcaeybiDd5Jo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

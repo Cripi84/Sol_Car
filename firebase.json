@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"sol-car","appId":"1:360140944876:android:3ff9da4a7837c0dc197cc9","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"sol-car","configurations":{"android":"1:360140944876:android:3ff9da4a7837c0dc197cc9","ios":"1:360140944876:ios:8222ea7e52fba4fd197cc9"}}}}}}
